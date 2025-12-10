@@ -92,11 +92,11 @@ if (function_exists('getCurrentUser')) {
                         <a href="login.php" class="btn btn-outline-primary btn-block">
                             <i class="fas fa-sign-in-alt"></i> Conecteaza-te
                         </a>
-                        <a href="/gym-project/public/register.php" class="btn btn-primary btn-block">
+                        <a href="register.php" class="btn btn-primary btn-block">
                             <i class="fas fa-user-plus"></i> Inregistreaza-te
                         </a>
                     <?php else: ?>
-                        <a href="/gym-project/public/dashboard.php" class="btn btn-primary btn-block">
+                        <a href="dashboard.php" class="btn btn-primary btn-block">
                             <i class="fas fa-tachometer-alt"></i> Panou de Control
                         </a>
                     <?php endif; ?>
@@ -117,13 +117,13 @@ if (function_exists('getCurrentUser')) {
                             <i class="fas fa-chevron-down"></i>
                         </button>
                         <div class="user-dropdown">
-                            <a href="/gym-project/public/dashboard.php"><i class="fas fa-tachometer-alt"></i> Panou de Control</a>
-                            <a href="/gym-project/public/profile.php"><i class="fas fa-user-edit"></i> Profil</a>
+                            <a href="dashboard.php"><i class="fas fa-tachometer-alt"></i> Panou de Control</a>
+                            <a href="profile.php"><i class="fas fa-user-edit"></i> Profil</a>
                             <?php if (isAdmin()): ?>
-                                <a href="/gym-project/admin/index.php"><i class="fas fa-cog"></i> Panou Admin</a>
+                                <a href="../admin/index.php"><i class="fas fa-cog"></i> Panou Admin</a>
                             <?php endif; ?>
                             <div class="dropdown-divider"></div>
-                            <a href="/gym-project/public/logout.php"><i class="fas fa-sign-out-alt"></i> Deconectare</a>
+                            <a href="logout.php"><i class="fas fa-sign-out-alt"></i> Deconectare</a>
                         </div>
                     </div>
                 <?php else: ?>
@@ -132,7 +132,7 @@ if (function_exists('getCurrentUser')) {
                         <a href="#contact" class="btn btn-outline-primary">
                             <i class="fas fa-calendar-check"></i> Incercare Gratuita
                         </a>
-                        <a href="/gym-project/public/register.php" class="btn btn-primary">
+                        <a href="register.php" class="btn btn-primary">
                             <i class="fas fa-user-plus"></i> Inregistreaza-te
                         </a>
                     </div>

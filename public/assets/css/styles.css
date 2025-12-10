@@ -215,8 +215,7 @@ a:hover {
   align-items: center;
   gap: 0.5rem;
   text-decoration: none;
-  position: absolute;
-  left: 5rem;
+  flex-shrink: 0;
 }
 
 .logo-text {
@@ -625,6 +624,23 @@ a:hover {
     display: flex;
   }
   
+  .logo {
+    font-size: 1.2rem;
+  }
+  
+  .logo-main,
+  .logo-sub {
+    font-size: 1.2rem;
+  }
+  
+  .logo i {
+    font-size: 1.4rem;
+  }
+  
+  .nav-content {
+    padding: 0.75rem 0;
+  }
+  
   .nav-menu {
     position: fixed;
     top: 0;
@@ -691,6 +707,19 @@ a:hover {
 @media (max-width: 480px) {
   .container {
     padding: 0 0.5rem;
+  }
+  
+  .logo {
+    font-size: 1rem;
+  }
+  
+  .logo-main,
+  .logo-sub {
+    font-size: 1rem;
+  }
+  
+  .logo i {
+    font-size: 1.2rem;
   }
   
   .section {
