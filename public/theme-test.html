@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Toggle Test</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .theme-status {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .test-card {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        .theme-toggle-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .theme-toggle {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .debug-info {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-family: monospace;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>Theme Toggle Test Page</h1>
+        
+        <div class="theme-toggle-container">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i> Toggle Theme
+            </button>
+        </div>
+        
+        <div class="theme-status">
+            <h2>Current Theme Status</h2>
+            <p>Current theme: <span id="current-theme">Loading...</span></p>
+            <p>Background color: <span id="bg-color">Loading...</span></p>
+            <p>Text color: <span id="text-color">Loading...</span></p>
+        </div>
+        
+        <div class="test-card">
+            <h3>Test Card</h3>
+            <p>This card should change colors when the theme is toggled.</p>
+            <p>Background uses var(--surface-color) and border uses var(--border-color).</p>
+        </div>
+        
+        <div class="debug-info">
+            <h3>Debug Information</h3>
+            <div id="debug-output">Click the theme toggle to see debug information...</div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Additional test functionality
+        function updateThemeStatus() {
+            const html = document.documentElement;
+            const currentTheme = html.getAttribute('data-theme') || 'not set';
+            const bgColor = getComputedStyle(document.body).backgroundColor;
+            const textColor = getComputedStyle(document.body).color;
+            
+            document.getElementById('current-theme').textContent = currentTheme;
+            document.getElementById('bg-color').textContent = bgColor;
+            document.getElementById('text-color').textContent = textColor;
+        }
+        
+        // Update status on load and every 500ms
+        document.addEventListener('DOMContentLoaded', function() {
+            updateThemeStatus();
+            setInterval(updateThemeStatus, 500);
+            
+            // Add click listener for debug output
+            document.getElementById('theme-toggle').addEventListener('click', function() {
+                setTimeout(() => {
+                    const debugOutput = document.getElementById('debug-output');
+                    const html = document.documentElement;
+                    const theme = html.getAttribute('data-theme');
+                    debugOutput.innerHTML = `
+                        <strong>Theme Toggle Debug:</strong><br>
+                        HTML data-theme: ${theme}<br>
+                        localStorage theme: ${localStorage.getItem('theme')}<br>
+                        Body background: ${getComputedStyle(document.body).backgroundColor}<br>
+                        Body color: ${getComputedStyle(document.body).color}<br>
+                        Timestamp: ${new Date().toLocaleTimeString()}
+                    `;
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>
