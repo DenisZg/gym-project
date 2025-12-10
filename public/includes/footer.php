@@ -118,10 +118,10 @@ require_once __DIR__ . '/../../php/functions.php';
                     <p>&copy; <?php echo date('Y'); ?> FitnessGym Pro. Toate drepturile rezervate.</p>
                 </div>
                 <div class="footer-links-bottom">
-                    <a href="/gym-project/public/privacy.php">Politica de Confidentialitate</a>
-                    <a href="/gym-project/public/terms.php">Termeni si Conditii</a>
-                    <a href="/gym-project/public/accessibility.php">Accesibilitate</a>
-                    <a href="/gym-project/public/sitemap.php">Harta Site</a>
+                    <a href="privacy.php">Politica de Confidentialitate</a>
+                    <a href="terms.php">Termeni si Conditii</a>
+                    <a href="accessibility.php">Accesibilitate</a>
+                    <a href="sitemap.php">Harta Site</a>
                 </div>
             </div>
         </div>
@@ -136,7 +136,7 @@ require_once __DIR__ . '/../../php/functions.php';
     <div class="toast-container" id="toastContainer"></div>
     
     <!-- JavaScript Principal -->
-    <script src="/gym-project/public/assets/js/main.js"></script>
+    <script src="assets/js/main.js"></script>
     
     <!-- JavaScript Specific Pentru Pagina -->
     <?php if (isset($additionalJS) && is_array($additionalJS)): ?>
@@ -169,7 +169,7 @@ require_once __DIR__ . '/../../php/functions.php';
                 submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Subscribing...';
                 submitBtn.disabled = true;
                 
-                fetch('/gym-project/public/newsletter-signup.php', {
+                fetch('newsletter-signup.php', {
                     method: 'POST',
                     body: formData
                 })

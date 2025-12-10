@@ -22,7 +22,7 @@ if (function_exists('getCurrentUser')) {
     <div class="container">
         <div class="nav-content">
             <!-- Logo -->
-            <a href="/gym-project/public/" class="logo">
+            <a href="./" class="logo">
                 <i class="fas fa-dumbbell"></i>
                 <div class="logo-text">
                     <span class="logo-main">FitnessGym</span>
@@ -54,17 +54,17 @@ if (function_exists('getCurrentUser')) {
                         <i class="fas fa-chevron-down dropdown-icon"></i>
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a href="/gym-project/public/services.php" class="dropdown-link">
-                            <i class="fas fa-list"></i> All Services
+                        <li><a href="services.php" class="dropdown-link">
+                            <i class="fas fa-dumbbell"></i> Services
                         </a></li>
-                        <li><a href="/gym-project/public/trainers.php" class="dropdown-link">
-                            <i class="fas fa-users"></i> Personal Trainers
+                        <li><a href="trainers.php" class="dropdown-link">
+                            <i class="fas fa-user"></i> Personal Trainers
                         </a></li>
-                        <li><a href="/gym-project/public/classes.php" class="dropdown-link">
+                        <li><a href="classes.php" class="dropdown-link">
                             <i class="fas fa-calendar"></i> Group Classes
                         </a></li>
                         <li class="dropdown-divider"></li>
-                        <li><a href="/gym-project/public/memberships.php" class="dropdown-link">
+                        <li><a href="memberships.php" class="dropdown-link">
                             <i class="fas fa-crown"></i> Memberships
                         </a></li>
                     </ul>
@@ -89,7 +89,7 @@ if (function_exists('getCurrentUser')) {
                 <!-- Butoane CTA Mobile -->
                 <li class="nav-item mobile-only">
                     <?php if (!isLoggedIn()): ?>
-                        <a href="/gym-project/public/login.php" class="btn btn-outline-primary btn-block">
+                        <a href="login.php" class="btn btn-outline-primary btn-block">
                             <i class="fas fa-sign-in-alt"></i> Conecteaza-te
                         </a>
                         <a href="/gym-project/public/register.php" class="btn btn-primary btn-block">

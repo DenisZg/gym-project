@@ -328,7 +328,7 @@ function validateUserData($name, $email, $password, $phone = '') {
  */
 function requireLogin() {
     if (!isLoggedIn()) {
-        header('Location: /gym-project/public/login.php');
+        header('Location: ../public/login.php');
         exit();
     }
 }
@@ -339,10 +339,10 @@ function requireLogin() {
  */
 function requireAdmin() {
     if (!isLoggedIn()) {
-        header('Location: /gym-project/public/login.php');
+        header('Location: ../public/login.php');
         exit();
     } elseif (!isAdmin()) {
-        header('Location: /gym-project/public/dashboard.php');
+        header('Location: ../public/dashboard.php');
         exit();
     }
 }

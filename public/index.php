@@ -71,7 +71,7 @@ include 'includes/header.php';
                     </div>
                 </div>
                 <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
-                    <a href="/gym-project/public/register.php" class="btn btn-primary btn-lg">
+                    <a href="register.php" class="btn btn-primary btn-lg">
                         <i class="fas fa-rocket"></i> Incepe Calatoria Ta
                     </a>
                 </div>
@@ -149,7 +149,7 @@ include 'includes/header.php';
                 <div class="service-content">
                     <h3>Antrenament Personal</h3>
                     <p>Sesiuni individuale cu antrenori certificati pentru a-ti maximiza rezultatele si a asigura forma corecta.</p>
-                    <a href="/gym-project/public/contact.php?service=personal-training" class="service-link">
+                    <a href="contact.php?service=personal-training" class="service-link">
                         Afla Mai Mult <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -165,7 +165,7 @@ include 'includes/header.php';
                 <div class="service-content">
                     <h3>Clase de Grup</h3>
                     <p>Antrenamente de grup pline de energie incluzand HIIT, yoga, spinning si multe altele cu instructori experti.</p>
-                    <a href="/gym-project/public/contact.php?service=group-classes" class="service-link">
+                    <a href="contact.php?service=group-classes" class="service-link">
                         Afla Mai Mult <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -181,7 +181,7 @@ include 'includes/header.php';
                 <div class="service-content">
                     <h3>Coaching Nutritional</h3>
                     <p>Planuri de mese personalizate si indrumare nutritionala pentru a-ti alimenta calatoria de fitness in mod eficient.</p>
-                    <a href="/gym-project/public/contact.php?service=nutrition" class="service-link">
+                    <a href="contact.php?service=nutrition" class="service-link">
                         Afla Mai Mult <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -232,7 +232,7 @@ include 'includes/header.php';
                 </div>
                 
                 <div class="membership-cta">
-                    <a href="/gym-project/public/register.php?plan=<?php echo $plan['id']; ?>" 
+                    <a href="register.php?plan=<?php echo $plan['id']; ?>" 
                        class="btn btn-primary btn-block">
                         Choose Plan <i class="fas fa-arrow-right"></i>
                     </a>
@@ -243,7 +243,7 @@ include 'includes/header.php';
         
         <div class="membership-footer text-center" data-aos="fade-up" data-aos-delay="400">
             <p>All memberships include access to locker rooms, WiFi, and member support.</p>
-            <a href="/gym-project/public/contact.php" class="btn btn-outline-primary">
+            <a href="contact.php" class="btn btn-outline-primary">
                 <i class="fas fa-phone"></i> Contact Us for Custom Plans
             </a>
         </div>
@@ -265,7 +265,7 @@ include 'includes/header.php';
             <?php foreach ($featuredTrainers as $index => $trainer): ?>
             <div class="trainer-card" data-aos="fade-up" data-aos-delay="<?php echo ($index + 1) * 100; ?>">
                 <div class="trainer-image">
-                    <img src="<?php echo $trainer['image'] ? '/gym-project/public/assets/images/gallery/' . esc($trainer['image']) : 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'; ?>" 
+                    <img src="<?php echo $trainer['image'] ? 'assets/images/gallery/' . esc($trainer['image']) : 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'; ?>" 
                          alt="<?php echo esc($trainer['name']); ?>">
                     <div class="trainer-overlay">
                         <div class="trainer-social">
@@ -313,7 +313,7 @@ include 'includes/header.php';
                         </blockquote>
                         <div class="testimonial-author">
                             <div class="author-avatar">
-                                <img src="<?php echo $testimonial['user_image'] ? '/gym-project/public/assets/images/uploads/testimonials/' . esc($testimonial['user_image']) : 'https://ui-avatars.com/api/?name=' . urlencode($testimonial['user_name']) . '&background=2c5aa0&color=fff'; ?>" 
+                                <img src="<?php echo $testimonial['user_image'] ? 'assets/images/uploads/testimonials/' . esc($testimonial['user_image']) : 'https://ui-avatars.com/api/?name=' . urlencode($testimonial['user_name']) . '&background=2c5aa0&color=fff'; ?>" 
                                      alt="<?php echo esc($testimonial['user_name']); ?>">
                             </div>
                             <div class="author-info">
@@ -344,7 +344,7 @@ include 'includes/header.php';
         <div class="gallery-grid">
             <?php foreach (array_slice($featuredGallery, 0, 8) as $index => $image): ?>
             <div class="gallery-item" data-aos="fade-up" data-aos-delay="<?php echo ($index + 1) * 50; ?>">
-                <img src="<?php echo '/gym-project/public/assets/images/gallery/' . esc($image['filename']); ?>" 
+                <img src="<?php echo 'assets/images/gallery/' . esc($image['filename']); ?>" 
                      alt="<?php echo esc($image['caption']); ?>"
                      onclick="openLightbox(<?php echo $index; ?>)">
                 <div class="gallery-overlay">
@@ -356,7 +356,7 @@ include 'includes/header.php';
         </div>
         
         <div class="gallery-cta text-center" data-aos="fade-up" data-aos-delay="400">
-            <a href="/gym-project/public/gallery.php" class="btn btn-primary">
+            <a href="gallery.php" class="btn btn-primary">
                 <i class="fas fa-images"></i> Vezi Galeria Completa
             </a>
         </div>
@@ -379,10 +379,10 @@ include 'includes/header.php';
                 Fa primul pas catre o versiune mai sanatoasa si mai puternica a ta.
             </p>
             <div class="cta-buttons">
-                <a href="/gym-project/public/register.php" class="btn btn-primary btn-lg">
+                <a href="register.php" class="btn btn-primary btn-lg">
                     <i class="fas fa-rocket"></i> Inregistreaza-te Acum
                 </a>
-                <a href="/gym-project/public/contact.php" class="btn btn-outline-white btn-lg">
+                <a href="contact.php" class="btn btn-outline-white btn-lg">
                     <i class="fas fa-calendar-check"></i> Rezerva Incercare Gratuita
                 </a>
             </div>
@@ -505,7 +505,7 @@ function initTestimonialsCarousel() {
 let currentLightboxIndex = 0;
 const galleryImages = <?php echo json_encode(array_map(function($img) {
     return [
-        'src' => '/gym-project/public/assets/images/gallery/' . $img['filename'],
+        'src' => 'assets/images/gallery/' . $img['filename'],
         'caption' => $img['caption']
     ];
 }, $featuredGallery)); ?>;

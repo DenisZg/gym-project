@@ -80,7 +80,7 @@ include 'includes/header.php';
                          data-aos="fade-up" 
                          data-aos-delay="<?php echo ($index % 12) * 50; ?>">
                         <div class="gallery-image-container">
-                            <img src="/gym-project/public/assets/images/gallery/<?php echo esc($image['filename']); ?>" 
+                            <img src="assets/images/gallery/<?php echo esc($image['filename']); ?>" 
                                  alt="<?php echo esc($image['caption']); ?>"
                                  onclick="openGalleryLightbox(<?php echo $index; ?>)">
                             <div class="gallery-item-overlay">
@@ -228,7 +228,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         if (galleryData[currentImageIndex]) {
             const imgData = galleryData[currentImageIndex];
-            image.src = '/gym-project/public/assets/images/gallery/' + imgData.filename;
+            image.src = 'assets/images/gallery/' + imgData.filename;
             image.alt = imgData.caption || imgData.filename;
             caption.textContent = imgData.caption || imgData.filename;
             category.textContent = imgData.category ? imgData.category.toUpperCase() : 'FACILITĂȚI';

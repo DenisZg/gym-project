@@ -189,7 +189,7 @@ include 'includes/header.php';
                     <!-- Profile View Mode -->
                     <div id="profileView" class="profile-view">
                         <div class="profile-avatar">
-                            <img src="<?php echo $user['profile_image'] ? '/gym-project/public/assets/images/uploads/profiles/' . esc($user['profile_image']) : 'https://ui-avatars.com/api/?name=' . urlencode($user['name']) . '&background=2c5aa0&color=fff&size=100'; ?>" 
+                            <img src="<?php echo $user['profile_image'] ? 'assets/images/uploads/profiles/' . esc($user['profile_image']) : 'https://ui-avatars.com/api/?name=' . urlencode($user['name']) . '&background=2c5aa0&color=fff&size=100'; ?>" 
                                  alt="Profile Picture">
                         </div>
                         <div class="profile-details">

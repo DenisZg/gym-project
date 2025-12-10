@@ -27,12 +27,12 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
     
     <!-- Main CSS -->
-    <link rel="stylesheet" href="/gym-project/public/assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="<?php echo isset($pageTitle) ? esc($pageTitle) . ' - FitnessGym Pro' : 'FitnessGym Pro'; ?>">
     <meta property="og:description" content="<?php echo isset($pageDescription) ? esc($pageDescription) : 'Transform your fitness journey with professional training and state-of-the-art equipment.'; ?>">
-    <meta property="og:image" content="/gym-project/public/assets/images/og-image.jpg">
+    <meta property="og:image" content="assets/images/og-image.jpg">
     <meta property="og:url" content="<?php echo 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     <meta property="og:type" content="website">
     
@@ -40,10 +40,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo isset($pageTitle) ? esc($pageTitle) . ' - FitnessGym Pro' : 'FitnessGym Pro'; ?>">
     <meta name="twitter:description" content="<?php echo isset($pageDescription) ? esc($pageDescription) : 'Transform your fitness journey with professional training and state-of-the-art equipment.'; ?>">
-    <meta name="twitter:image" content="/gym-project/public/assets/images/og-image.jpg">
+    <meta name="twitter:image" content="assets/images/og-image.jpg">
     
     <!-- Preload critical resources -->
-    <link rel="preload" href="/gym-project/public/assets/css/styles.css" as="style">
+    <link rel="preload" href="assets/css/styles.css" as="style">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" as="style">
     
     <?php if (isset($additionalCSS) && is_array($additionalCSS)): ?>
